@@ -1,0 +1,145 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+/* report.css */
+
+body {
+    font-family: 'Orbitron', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fa;
+    color: #121e2b;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    background-color: #ffffff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+  }
+  
+  .logo-wrapper {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 30px;
+  }
+  .btn-download-pdf {
+    background-color: #2e3e5c;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .btn-download-pdf:hover {
+    background-color: #1a2c45;
+  }
+  
+  .logo-wrapper img {
+    width: 100%;
+    display: block;
+    border-radius: 50%;
+  }
+  
+  h1.title {
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #121e2b;
+  }
+  
+  p.subtitle {
+    font-size: 18px;
+    text-align: center;
+    color: #4b566b;
+    margin-bottom: 30px;
+  }
+  
+  p.meta {
+    font-size: 14px;
+    text-align: center;
+    color: #4b566b;
+    margin-top: 20px;
+  }
+  
+  .section {
+    margin: 40px 0;
+    padding: 25px;
+    background-color: #f8f9fc;
+    border-radius: 8px;
+  }
+  
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #121e2b;
+  }
+  
+  .metadata-table {
+    width: 100%;
+    font-size: 14px;
+    color: #4b566b;
+    border-collapse: collapse;
+  }
+  
+  .metadata-table td {
+    padding: 6px 0;
+  }
+  
+  .summary-text {
+    font-size: 15px;
+    color: #4b566b;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  
+  .metric-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  
+  .metric-box {
+    flex: 1;
+    min-width: 150px;
+    background-color: #2e3e5c;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+  }
+  
+  .metric-box p:first-child {
+    margin: 0;
+    color: #9ecfff;
+    font-size: 14px;
+  }
+  
+  .metric-box p:last-child {
+    margin: 5px 0 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+  }
+  
+  .metric-box.exposed-assets p:first-child {
+    color: #ffdf9e;
+  }
+  
+  .metric-box.leaked-credentials p:first-child {
+    color: #ff9e9e;
+  }
+  
